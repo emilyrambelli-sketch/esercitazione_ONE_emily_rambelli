@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>emy’s studio · Emily Rambelli, design studio a San Marino</title>
+  <meta name="description" content="Portfolio di Emily Rambelli, studentessa di Design a San Marino: copertine, loghi, etichette, illustrazione vettoriale e oggetti. Aperta a stage e collaborazioni.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+
+  <!-- griglia a 12 colonne, base, componenti -->
+  <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- segnala che JavaScript è attivo (serve alle animazioni d'entrata) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="salta" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ===================== TESTATA: navigazione primaria ad ancore ===================== -->
+  <header class="testata">
+    <div class="container">
+      <a class="logo" href="#home" aria-label="emy’s studio, torna all’inizio">emy’s studio</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principale" aria-label="Apri il menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu-principale" aria-label="Menu principale">
+        <ul>
+          <li><a href="#chi-sono">Chi sono</a></li>
+          <li><a href="#progetti">Progetti</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#disegno">Disegno</a></li>
+          <li><a class="btn btn-scuro" href="#contatti">Scrivimi</a></li>
+        </ul>
+        <p class="menu-extra">Scrivimi a<br><a href="mailto:emysstudio@gmail.com">emysstudio@gmail.com</a><br><a href="tel:+393349390200">334 939 0200</a></p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" aria-labelledby="titolo-home">
+      <div class="container">
+        <div class="hero-box su-scuro">
+          <div class="row">
+            <div class="col-lg-7 hero-testo">
+              <span class="t-label">Design studio di Emily Rambelli</span>
+              <h1 class="t-display" id="titolo-home">emy’s studio.</h1>
+              <p class="hero-motto">Where the ideas<br>take shape.</p>
+              <p class="t-body misura">Studio Design a San Marino. Copertine, loghi, etichette e oggetti, dalla prima idea al progetto finito.</p>
+              <div>
+                <span class="badge"><span class="badge-punto" aria-hidden="true"></span>Aperta a stage e collaborazioni</span>
+              </div>
+              <div class="hero-azioni">
+                <a class="btn btn-chiaro" href="#progetti">Esplora i progetti
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-5 hero-foto">
+              <img src="img/emily-ritratto.jpg" alt="Emily Rambelli sorride davanti a un muro bianco, maglia bianca e girocollo nero" width="1080" height="1520">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHI SONO ===================== -->
+    <section class="sezione" id="chi-sono" aria-labelledby="titolo-chi">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-5 chi-testo rivela">
+            <span class="t-label">Chi sono</span>
+            <h2 class="t-h1" id="titolo-chi">Tra la matita<br>e il pixel.</h2>
+            <p class="misura">Sono Emily, studentessa di Design all’Università di San Marino. Vivo a metà strada tra il disegno a mano e lo schermo: mi piacciono le idee semplici, le copertine che si fanno guardare due volte e gli oggetti di tutti i giorni raccontati con una linea sola.</p>
+            <p class="domanda misura">Ogni progetto inizia con una domanda: cosa deve ricordare chi lo guarda?</p>
+            <a class="link-freccia" href="#contatti">Lavoriamo insieme
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <div class="col-lg-6 offset-lg-1 rivela">
+            <figure class="copertine">
+              <img class="copertina copertina-1" src="img/legacy-copertina-1.jpg" alt="Copertina della rivista Legacy con una Ferrari rossa" width="560" height="793" loading="lazy">
+              <img class="copertina copertina-2" src="img/legacy-copertina-3.jpg" alt="Copertina della rivista Legacy con una Jaguar E-type" width="560" height="793" loading="lazy">
+              <img class="copertina copertina-3" src="img/legacy-copertina-2.jpg" alt="Copertina della rivista Legacy con una Porsche 911 nera" width="560" height="793" loading="lazy">
+              <figcaption>Legacy, a magazine about timeless cars</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROGETTI ===================== -->
+    <section class="sezione" id="progetti" aria-labelledby="titolo-progetti" style="padding-top:0">
+      <div class="container">
+        <div class="row align-items-end intestazione">
+          <div class="col-lg-6">
+            <span class="t-label">Progetti</span>
+            <h2 class="t-h2" id="titolo-progetti">Cose disegnate con cura.</h2>
+          </div>
+          <div class="col-lg-6">
+            <div class="filtri" role="group" aria-label="Filtra i progetti per tipo">
+              <button class="filtro" type="button" data-filtro="tutti" aria-pressed="true">Tutti</button>
+              <button class="filtro" type="button" data-filtro="editoria" aria-pressed="false">Editoria</button>
+              <button class="filtro" type="button" data-filtro="branding" aria-pressed="false">Branding</button>
+              <button class="filtro" type="button" data-filtro="illustrazione" aria-pressed="false">Illustrazione</button>
+              <button class="filtro" type="button" data-filtro="3d" aria-pressed="false">3D</button>
+            </div>
+            <p class="solo-lettori" id="avviso-filtri" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="row">
+          <article class="col-lg-6 card-progetto card-grande rivela" data-categoria="illustrazione editoria">
+            <a href="skruvsta.html">
+              <div class="card-immagine rosa contieni">
+                <img src="img/skruvsta-pagina-5.jpg" alt="Pagina del libretto: la sedia SKRUVSTA disegnata in azzurro" width="790" height="1040" loading="lazy">
+              </div>
+              <div class="card-testo">
+                <span class="t-label">Illustrazione vettoriale · Libretto</span>
+                <h3 class="t-h3">Sedia SKRUVSTA</h3>
+                <p class="misura">Una sedia di tutti i giorni, guardata come un ritratto. Tre letture dello stesso oggetto: la linea, il colore, la luce.</p>
+                <span class="link-freccia">Sfoglia il libretto
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <article class="col-lg-6 card-progetto card-grande rivela" data-categoria="branding">
+            <a href="ghost-and-tonic.html">
+              <div class="card-immagine scuro contieni">
+                <img src="img/ghost-manifesto.jpg" alt="Manifesto Ghost and Tonic: Don’t waste your day, drink and play" width="900" height="1272" loading="lazy">
+              </div>
+              <div class="card-testo">
+                <span class="t-label">Branding · Packaging · Campagna</span>
+                <h3 class="t-h3">Ghost &amp; Tonic</h3>
+                <p class="misura">Un gin tonic “thought to be shared”, servito in una sacca da flebo. Nome, logo, etichette dei gusti e campagna.</p>
+                <span class="link-freccia">Guarda il progetto
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <article class="col-md-6 col-lg-3 card-progetto rivela" data-categoria="editoria">
+            <button class="card-link" type="button" data-lightbox="img/legacy-copertina-2.jpg" data-didascalia="Legacy, copertina con la Porsche 911">
+              <div class="card-immagine rosa contieni">
+                <img src="img/legacy-copertina-2.jpg" alt="Copertina della rivista Legacy con una Porsche 911" width="560" height="793" loading="lazy">
+              </div>
+              <div class="card-testo">
+                <span class="t-label">Editoria</span>
+                <h3 class="t-h3">Legacy</h3>
+                <p>Una rivista sulle auto senza tempo: tre copertine, una per ogni mito.</p>
+                <span class="finto-link">Ingrandisci
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </button>
+          </article>
+
+          <article class="col-md-6 col-lg-3 card-progetto rivela" data-categoria="editoria">
+            <button class="card-link" type="button" data-lightbox="img/leporello.jpg" data-didascalia="Leporello: un articolo che si apre a fisarmonica">
+              <div class="card-immagine contieni">
+                <img src="img/leporello.jpg" alt="Leporello aperto con tipografia rossa e cerchi" width="1100" height="550" loading="lazy">
+              </div>
+              <div class="card-testo">
+                <span class="t-label">Editoria · con Giacomo</span>
+                <h3 class="t-h3">Leporello</h3>
+                <p>Un articolo del Sole che si apre a fisarmonica: tipografia rossa, cerchi e tanto respiro.</p>
+                <span class="finto-link">Ingrandisci
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </button>
+          </article>
+
+          <article class="col-md-6 col-lg-3 card-progetto rivela" data-categoria="illustrazione">
+            <button class="card-link" type="button" data-lightbox="img/dyson-supersonic.png" data-didascalia="Dyson Supersonic, ridisegnato in vettoriale">
+              <div class="card-immagine contieni">
+                <img src="img/dyson-supersonic.png" alt="Asciugacapelli Dyson Supersonic fucsia e grigio, illustrazione vettoriale" loading="lazy">
+              </div>
+              <div class="card-testo">
+                <span class="t-label">Illustrazione vettoriale</span>
+                <h3 class="t-h3">Dyson Supersonic</h3>
+                <p>Un anello, un manico e un fucsia che si fa notare. Ridisegnato in vettoriale, materiali inclusi.</p>
+                <span class="finto-link">Ingrandisci
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </button>
+          </article>
+
+          <article class="col-md-6 col-lg-3 card-progetto rivela" data-categoria="3d">
+            <button class="card-link" type="button" data-lightbox="img/occhiali-sport.png" data-didascalia="Occhiali sport modellati in Rhino">
+              <div class="card-immagine contieni">
+                <img src="img/occhiali-sport.png" alt="Occhiali sportivi con lente a scudo rosa, modello 3D" loading="lazy">
+              </div>
+              <div class="card-testo">
+                <span class="t-label">Modellazione 3D · con Sofia Angelini</span>
+                <h3 class="t-h3">Occhiali sport</h3>
+                <p>Una lente a scudo e un rosa che non chiede permesso. Modellati in Rhino, pezzo dopo pezzo.</p>
+                <span class="finto-link">Ingrandisci
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROCESSO (dietro le quinte) ===================== -->
+    <section class="sezione" id="processo" aria-labelledby="titolo-processo" style="padding-top:24px">
+      <div class="container">
+        <div class="row align-items-end intestazione">
+          <div class="col-lg-7">
+            <span class="t-label">Dietro le quinte</span>
+            <h2 class="t-h2" id="titolo-processo">Prima della versione giusta.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="misura">Ogni progetto passa da tante prove. Qui c’è quello che di solito resta nel cassetto.</p>
+          </div>
+        </div>
+
+        <div class="row bozze-riga rivela">
+          <div class="col-lg-3">
+            <span class="t-label">Manifesto tipografico · con Cerioni</span>
+            <h3 class="t-h3">Fuoco piegato</h3>
+            <p>Dalla fiamma rosa alla versione a incastri, fino al manifesto finale.</p>
+          </div>
+          <div class="col-lg-9">
+            <div class="bozze">
+              <figure class="bozza">
+                <button type="button" data-lightbox="img/fuoco-bozza-1.jpg" data-didascalia="Fuoco piegato, prima idea"><img src="img/fuoco-bozza-1.jpg" alt="Fuoco piegato, prima idea: fiamma rosa" loading="lazy"></button>
+                <figcaption>Prima idea</figcaption>
+              </figure>
+              <svg class="bozza-freccia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <figure class="bozza">
+                <button type="button" data-lightbox="img/fuoco-bozza-2.jpg" data-didascalia="Fuoco piegato, seconda versione"><img src="img/fuoco-bozza-2.jpg" alt="Fuoco piegato, seconda versione a incastri" loading="lazy"></button>
+                <figcaption>Seconda versione</figcaption>
+              </figure>
+              <svg class="bozza-freccia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <figure class="bozza">
+                <button type="button" data-lightbox="img/fuoco-definitivo.jpg" data-didascalia="Fuoco piegato, manifesto definitivo"><img src="img/fuoco-definitivo.jpg" alt="Fuoco piegato, manifesto definitivo" loading="lazy"></button>
+                <figcaption>Definitivo</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- fascia che si apre con slideDown e si chiude con slideUp -->
+        <div class="slide-row" id="miaRow">
+          <div class="row bozze-riga">
+            <div class="col-lg-3">
+              <span class="t-label">Editoria</span>
+              <h3 class="t-h3">Legacy</h3>
+              <p>Quattro prove di copertina prima di quella finale: titoli, tagli e colori diversi.</p>
+            </div>
+            <div class="col-lg-9">
+              <div class="bozze">
+                <figure class="bozza"><button type="button" data-lightbox="img/legacy-prova-1.jpg" data-didascalia="Legacy, prova 1"><img src="img/legacy-prova-1.jpg" alt="Legacy, prova di copertina 1" loading="lazy"></button><figcaption>Prova 1</figcaption></figure>
+                <figure class="bozza"><button type="button" data-lightbox="img/legacy-prova-2.jpg" data-didascalia="Legacy, prova 2"><img src="img/legacy-prova-2.jpg" alt="Legacy, prova di copertina 2" loading="lazy"></button><figcaption>Prova 2</figcaption></figure>
+                <figure class="bozza"><button type="button" data-lightbox="img/legacy-prova-3.jpg" data-didascalia="Legacy, prova 3"><img src="img/legacy-prova-3.jpg" alt="Legacy, prova di copertina 3" loading="lazy"></button><figcaption>Prova 3</figcaption></figure>
+                <figure class="bozza"><button type="button" data-lightbox="img/legacy-prova-4.jpg" data-didascalia="Legacy, prova 4"><img src="img/legacy-prova-4.jpg" alt="Legacy, prova di copertina 4" loading="lazy"></button><figcaption>Prova 4</figcaption></figure>
+                <svg class="bozza-freccia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                <figure class="bozza"><button type="button" data-lightbox="img/legacy-copertina-1.jpg" data-didascalia="Legacy, versione finale"><img src="img/legacy-copertina-1.jpg" alt="Legacy, copertina finale" loading="lazy"></button><figcaption>Versione finale</figcaption></figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn btn-bordo apri-bozze" id="slide-toggle" type="button" aria-expanded="false" aria-controls="miaRow">
+          <span class="etichetta">Mostra altre bozze</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===================== DISEGNO A MANO ===================== -->
+    <section class="sezione disegno" id="disegno" aria-labelledby="titolo-disegno" style="padding-top:24px">
+      <div class="container">
+        <div class="row align-items-end intestazione">
+          <div class="col-lg-7">
+            <span class="t-label">Disegno a mano</span>
+            <h2 class="t-h2" id="titolo-disegno">Ogni linea è una scelta.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="misura">Riga, squadra e matita HB: qui nasce tutto. Disegnare a mano mi insegna a guardare con lentezza.</p>
+          </div>
+        </div>
+        <div class="row">
+          <figure class="col-lg-5 rivela">
+            <button type="button" data-lightbox="img/disegno-cattedrale.jpg" data-didascalia="Pianta di una cattedrale gotica, matita su carta">
+              <img src="img/disegno-cattedrale.jpg" alt="Pianta di una cattedrale gotica disegnata a matita" loading="lazy">
+            </button>
+            <figcaption class="t-small">Pianta di una cattedrale gotica, matita su carta</figcaption>
+          </figure>
+          <figure class="col-lg-7 rivela">
+            <button type="button" data-lightbox="img/disegno-villa.jpg" data-didascalia="Assonometria di una villa di Le Corbusier, in corso">
+              <img src="img/disegno-villa.jpg" alt="Assonometria di una villa di Le Corbusier a matita, con squadre sul foglio" loading="lazy">
+            </button>
+            <figcaption class="t-small">Assonometria di una villa di Le Corbusier, in corso</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATTI ===================== -->
+    <section class="sezione" id="contatti" aria-labelledby="titolo-contatti" style="padding-top:24px">
+      <div class="container">
+        <div class="contatti-box su-scuro">
+          <div class="row">
+            <div class="col-lg-5">
+              <span class="t-label">Contatti</span>
+              <h2 class="t-h1" id="titolo-contatti" style="color:#fff">Hai un’idea?<br>Diamole una forma.</h2>
+              <p class="misura">Stage, collaborazioni, progetti da inventare insieme: scrivimi, il caffè lo offro io.</p>
+              <dl class="contatti-dati">
+                <dt>Email</dt>
+                <dd><a class="contatti-mail" href="mailto:emysstudio@gmail.com">emysstudio@gmail.com</a></dd>
+                <dt>Telefono</dt>
+                <dd><a class="contatti-mail" href="tel:+393349390200">334 939 0200</a></dd>
+                <dt>Dove</dt>
+                <dd>San Marino e Ravenna,<br>o ovunque online.</dd>
+              </dl>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="modulo">
+                <form id="modulo-contatti" name="contatti" action="mailto:emysstudio@gmail.com" method="post" novalidate>
+                  <div class="row">
+                    <div class="col-md-6 campo">
+                      <label for="nome">Nome</label>
+                      <input type="text" id="nome" name="nome" placeholder="Il tuo nome" autocomplete="name" required aria-describedby="errore-nome">
+                      <span class="messaggio-errore" id="errore-nome">Scrivi il tuo nome.</span>
+                    </div>
+                    <div class="col-md-6 campo">
+                      <label for="email">Email</label>
+                      <input type="email" id="email" name="email" placeholder="nome@esempio.it" autocomplete="email" required aria-describedby="errore-email">
+                      <span class="messaggio-errore" id="errore-email">Controlla l’email: manca la @ o il dominio.</span>
+                    </div>
+                  </div>
+                  <div class="campo">
+                    <fieldset>
+                      <legend>Di cosa si tratta?</legend>
+                      <div class="scelte">
+                        <label class="scelta"><input type="radio" name="tipo" value="Stage"><span>Stage</span></label>
+                        <label class="scelta"><input type="radio" name="tipo" value="Freelance" checked><span>Freelance</span></label>
+                        <label class="scelta"><input type="radio" name="tipo" value="Collaborazione"><span>Collaborazione</span></label>
+                        <label class="scelta"><input type="radio" name="tipo" value="Altro"><span>Altro</span></label>
+                      </div>
+                    </fieldset>
+                  </div>
+                  <div class="campo">
+                    <label for="messaggio">Messaggio</label>
+                    <textarea id="messaggio" name="messaggio" placeholder="Raccontami il progetto, i tempi e cosa ti serve…" required aria-describedby="errore-messaggio"></textarea>
+                    <span class="messaggio-errore" id="errore-messaggio">Scrivi almeno una frase sul progetto.</span>
+                  </div>
+                  <div class="campo">
+                    <label class="privacy" for="privacy">
+                      <input type="checkbox" id="privacy" name="privacy" required aria-describedby="errore-privacy">
+                      Acconsento a essere ricontattata/o all’indirizzo che ho scritto.
+                    </label>
+                    <span class="messaggio-errore" id="errore-privacy">Serve il consenso per risponderti.</span>
+                  </div>
+                  <div class="modulo-fondo">
+                    <span class="t-small" style="color:var(--grigio)">Si aprirà la tua app di posta con il messaggio pronto.</span>
+                    <button class="btn btn-rosa" type="submit">Invia
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </button>
+                  </div>
+                </form>
+
+                <div class="modulo-ok" aria-live="polite">
+                  <div class="spunta" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                  </div>
+                  <h3 class="t-h3" tabindex="-1">Messaggio pronto!</h3>
+                  <p>Ho aperto la tua app di posta con il testo già scritto: premi invia e ti rispondo entro pochi giorni.</p>
+                  <a class="btn btn-scuro" href="mailto:emysstudio@gmail.com">Riapri la mail</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER: navigazione di servizio ===================== -->
+  <footer class="piede">
+    <div class="container">
+      <nav class="piede-menu" aria-label="Menu del footer">
+        <ul>
+          <li><a href="#chi-sono">Chi sono</a></li>
+          <li><a href="#progetti">Progetti</a></li>
+          <li><a href="skruvsta.html">Sedia SKRUVSTA</a></li>
+          <li><a href="ghost-and-tonic.html">Ghost &amp; Tonic</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="piede-fondo t-small">
+        <span>© <span id="anno">2026</span> Emily Rambelli · emy’s studio</span>
+        <a href="#home">Torna su ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Immagine ingrandita">
+    <button class="lightbox-chiudi" type="button" aria-label="Chiudi l’immagine">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img alt="">
+    <p></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

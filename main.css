@@ -1,0 +1,137 @@
+/* =========================================================
+   emy's studio — main.css
+   Base: font (@font-face), colori, reset, scala tipografica
+   responsive (desktop / tablet 992px / smartphone 767px)
+   ========================================================= */
+
+/* ---------- FONT INTERNI AL SITO (@font-face) ---------- */
+@font-face {
+  font-family: "Clash Display";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/ClashDisplay-Bold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Sans";
+  font-weight: 100 1000;           /* font variabile: un solo file per tutti i pesi */
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/DMSans-Variable.woff2") format("woff2");
+}
+
+/* ---------- COLORI ----------
+   Rapporti di contrasto verificati (WCAG 2.1 livello AA):
+   --ink su --bg 17:1 · --grigio su --bg 6.4:1 · --rosa-testo su --bg 6.4:1
+   --ink su --rosa 6.4:1 (testo dei pulsanti rosa)
+   Il rosa chiaro --rosa (#F06C9B) su fondo chiaro non basta per i testi:
+   lo uso solo per fondi, pulsanti e decorazioni. */
+:root {
+  --ink: #151515;
+  --bg: #FFF7F6;
+  --bianco: #FFFFFF;
+  --grigio: #5E5A5B;
+  --grigio-chiaro: #E9DEDD;
+  --rosa: #F06C9B;
+  --rosa-testo: #B3124F;
+  --rosa-chiaro: #FDE3EA;
+  --rosa-su-scuro: #FFB3CC;
+  --testo-su-scuro: #C9C3C5;
+
+  --font-titoli: "Clash Display", "Arial Black", sans-serif;
+  --font-testo: "DM Sans", Arial, sans-serif;
+
+  --raggio: 28px;
+  --raggio-piccolo: 16px;
+  --durata: .35s;
+}
+
+/* ---------- RESET ESSENZIALE ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; } /* le ancore non finiscono sotto il menu fisso */
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-testo);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+
+/* liste: tolgo margin, padding e segno (lezione CSS 4) */
+ul, ol { margin: 0; padding: 0; }
+li { list-style-type: none; }
+
+/* ---------- SCALA TIPOGRAFICA ----------
+   Interlinea web intorno al 140% del corpo; un po' meno per i titoli grandi.
+   Testo allineato a bandiera sinistra, mai giustificato. */
+.t-display { font-family: var(--font-titoli); font-weight: 700; font-size: 92px; line-height: 94px; letter-spacing: -1px; margin: 0; }
+.t-h1      { font-family: var(--font-titoli); font-weight: 700; font-size: 72px;  line-height: 76px;  margin: 0; }
+.t-h2      { font-family: var(--font-titoli); font-weight: 700; font-size: 56px;  line-height: 60px;  margin: 0; }
+.t-h3      { font-family: var(--font-titoli); font-weight: 700; font-size: 30px;  line-height: 36px;  margin: 0; }
+.t-lead    { font-size: 22px; line-height: 32px; margin: 0; }
+.t-body, p { font-size: 18px; line-height: 27px; }
+.t-small   { font-size: 15px; line-height: 22px; }
+.t-label   {
+  display: block;
+  font-size: 13px; line-height: 18px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--rosa-testo);
+  margin: 0 0 14px;
+}
+.su-scuro .t-label { color: var(--rosa-su-scuro); }
+
+/* giustezza: massimo circa 70 battute per riga nei testi lunghi */
+.misura { max-width: 62ch; }
+
+/* ---------- TABLET ---------- */
+@media only screen and (max-width: 992px) {
+  .t-display { font-size: 80px; line-height: 82px; }
+  .t-h1      { font-size: 56px; line-height: 60px; }
+  .t-h2      { font-size: 44px; line-height: 48px; }
+  .t-h3      { font-size: 26px; line-height: 32px; }
+  .t-lead    { font-size: 20px; line-height: 30px; }
+}
+
+/* ---------- SMARTPHONE ----------
+   Non è uno zoom out: i titoli si riducono, ma il testo resta a 18px
+   (interlinea 26px) per restare leggibile sullo schermo piccolo. */
+@media only screen and (max-width: 767px) {
+  .t-display { font-size: 54px; line-height: 56px; letter-spacing: -.5px; }
+  .t-h1      { font-size: 44px; line-height: 48px; }
+  .t-h2      { font-size: 36px; line-height: 40px; }
+  .t-h3      { font-size: 24px; line-height: 30px; }
+  .t-lead    { font-size: 19px; line-height: 28px; }
+  .t-body, p { font-size: 18px; line-height: 26px; }
+  .t-small   { font-size: 16px; line-height: 23px; }
+  html { scroll-padding-top: 80px; }
+}
+
+/* ---------- ACCESSIBILITÀ ---------- */
+/* focus ben visibile per chi naviga con la tastiera */
+:focus-visible { outline: 3px solid var(--rosa-testo); outline-offset: 3px; border-radius: 6px; }
+.su-scuro :focus-visible { outline-color: var(--rosa-su-scuro); }
+
+/* link "salta al contenuto": compare solo con la tastiera */
+.salta {
+  position: absolute; left: 16px; top: -60px; z-index: 200;
+  background: var(--ink); color: var(--bianco);
+  padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: 700;
+  transition: top .2s;
+}
+.salta:focus { top: 16px; }
+
+/* testo solo per i lettori di schermo */
+.solo-lettori {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* chi ha chiesto meno animazioni nel sistema operativo non le vede */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

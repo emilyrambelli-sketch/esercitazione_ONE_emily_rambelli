@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sedia SKRUVSTA, il libretto · emy’s studio</title>
+  <meta name="description" content="Il libretto illustrato della sedia SKRUVSTA di Emily Rambelli: un oggetto di tutti i giorni raccontato in illustrazione vettoriale. Sfoglialo pagina per pagina.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+
+  <!-- griglia a 12 colonne, base, componenti -->
+  <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- segnala che JavaScript è attivo (serve alle animazioni d'entrata) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="salta" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ===================== TESTATA: navigazione primaria ad ancore ===================== -->
+  <header class="testata">
+    <div class="container">
+      <a class="logo" href="index.html#home" aria-label="emy’s studio, torna alla home">emy’s studio</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principale" aria-label="Apri il menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu-principale" aria-label="Menu principale">
+        <ul>
+          <li><a href="index.html#chi-sono">Chi sono</a></li>
+          <li><a class="attivo" href="index.html#progetti" aria-current="page">Progetti</a></li>
+          <li><a href="index.html#processo">Processo</a></li>
+          <li><a href="index.html#disegno">Disegno</a></li>
+          <li><a class="btn btn-scuro" href="index.html#contatti">Scrivimi</a></li>
+        </ul>
+        <p class="menu-extra">Scrivimi a<br><a href="mailto:emysstudio@gmail.com">emysstudio@gmail.com</a><br><a href="tel:+393349390200">334 939 0200</a></p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto">
+
+    <section class="progetto-testa" aria-labelledby="titolo-progetto">
+      <div class="container">
+        <nav class="briciole" aria-label="Sei qui">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#progetti">Progetti</a></li>
+            <li><span aria-current="page">Sedia SKRUVSTA</span></li>
+          </ol>
+        </nav>
+        <div class="row align-items-end">
+          <div class="col-lg-7">
+            <h1 class="t-h1" id="titolo-progetto">Sedia SKRUVSTA, il libretto</h1>
+            <p class="t-lead misura">Una sedia di tutti i giorni, guardata come un ritratto. Un piccolo libretto che racconta un oggetto attraverso la rappresentazione vettoriale.</p>
+          </div>
+        </div>
+        <dl class="scheda">
+          <div><dt>Corso</dt><dd>Rappresentazione digitale 2D</dd></div>
+          <div><dt>Progetto</dt><dd>Libretto illustrato</dd></div>
+          <div><dt>Pagine</dt><dd>8</dd></div>
+          <div><dt>Tecnica</dt><dd>Illustrazione vettoriale</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section aria-labelledby="titolo-sfoglia">
+      <div class="container">
+        <h2 class="solo-lettori" id="titolo-sfoglia">Sfoglia il libretto</h2>
+        <div class="sfoglia " data-titolo="Libretto SKRUVSTA" tabindex="-1"
+          data-pagine='[["img/skruvsta-pagina-1.jpg"], ["img/skruvsta-pagina-2.jpg", "img/skruvsta-pagina-3.jpg"], ["img/skruvsta-pagina-4.jpg", "img/skruvsta-pagina-5.jpg"], ["img/skruvsta-pagina-6.jpg", "img/skruvsta-pagina-7.jpg"], ["img/skruvsta-pagina-8.jpg"]]'
+          data-etichette='["Copertina", "Pagine 2–3", "Pagine 4–5", "Pagine 6–7", "Retro"]'
+          data-miniature='[["img/skruvsta-mini-1.jpg"], ["img/skruvsta-mini-2.jpg", "img/skruvsta-mini-3.jpg"], ["img/skruvsta-mini-4.jpg", "img/skruvsta-mini-5.jpg"], ["img/skruvsta-mini-6.jpg", "img/skruvsta-mini-7.jpg"], ["img/skruvsta-mini-8.jpg"]]'>
+          <div class="sfoglia-palco">
+            <button class="sfoglia-freccia indietro" type="button" aria-label="Pagina precedente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <div class="sfoglia-pagine"></div>
+            <button class="sfoglia-freccia avanti" type="button" aria-label="Pagina successiva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <p class="sfoglia-stato" aria-live="polite"></p>
+          <div class="miniature" role="group" aria-label="Pagine del libretto"></div>
+        </div>
+        <p class="t-small" style="color:var(--grigio);margin-top:14px">Usa le frecce, le miniature, i tasti ← → della tastiera o scorri con il dito.</p>
+      </div>
+    </section>
+
+    <section class="sezione" aria-labelledby="titolo-letture">
+      <div class="container">
+        <div class="row intestazione">
+          <div class="col-lg-7">
+            <span class="t-label">Il concept</span>
+            <h2 class="t-h2" id="titolo-letture">Tre letture dello stesso oggetto.</h2>
+          </div>
+        </div>
+        <div class="row galleria">
+          <figure class="col-md-4 rivela">
+            <button type="button" data-lightbox="img/skruvsta-pagina-4.jpg" data-didascalia="La linea: la sedia disegnata solo con il contorno"><img src="img/skruvsta-pagina-4.jpg" alt="La sedia SKRUVSTA disegnata solo con il contorno" loading="lazy" style="background:#fff"></button>
+            <figcaption><strong>La linea.</strong> Solo il contorno, per capire la forma.</figcaption>
+          </figure>
+          <figure class="col-md-4 rivela">
+            <button type="button" data-lightbox="img/skruvsta-pagina-5.jpg" data-didascalia="Il colore: la sedia in azzurro"><img src="img/skruvsta-pagina-5.jpg" alt="La sedia SKRUVSTA campita in azzurro" loading="lazy" style="background:#fff"></button>
+            <figcaption><strong>Il colore.</strong> Le superfici diventano campiture piatte.</figcaption>
+          </figure>
+          <figure class="col-md-4 rivela">
+            <button type="button" data-lightbox="img/skruvsta-pagina-6.jpg" data-didascalia="La luce: la sedia con ombre e riflessi"><img src="img/skruvsta-pagina-6.jpg" alt="La sedia SKRUVSTA con ombre e riflessi" loading="lazy" style="background:#fff"></button>
+            <figcaption><strong>La luce.</strong> Ombre e riflessi danno peso all’oggetto.</figcaption>
+          </figure>
+        </div>
+        <div class="prossimo">
+          <a href="ghost-and-tonic.html">
+            <span><span class="t-label" style="color:var(--grigio)">Progetto successivo</span><span class="t-h2" style="display:block">Ghost &amp; Tonic →</span></span>
+            <img src="img/ghost-logo.jpg" alt="" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER: navigazione di servizio ===================== -->
+  <footer class="piede">
+    <div class="container">
+      <nav class="piede-menu" aria-label="Menu del footer">
+        <ul>
+          <li><a href="index.html#chi-sono">Chi sono</a></li>
+          <li><a href="index.html#progetti">Progetti</a></li>
+          <li><a href="skruvsta.html">Sedia SKRUVSTA</a></li>
+          <li><a href="ghost-and-tonic.html">Ghost &amp; Tonic</a></li>
+          <li><a href="index.html#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="piede-fondo t-small">
+        <span>© <span id="anno">2026</span> Emily Rambelli · emy’s studio</span>
+        <a href="#contenuto">Torna su ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Immagine ingrandita">
+    <button class="lightbox-chiudi" type="button" aria-label="Chiudi l’immagine">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img alt="">
+    <p></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

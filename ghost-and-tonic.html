@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ghost & Tonic, branding e campagna · emy’s studio</title>
+  <meta name="description" content="Ghost and Tonic: il gin tonic servito in una sacca da flebo. Naming, logo, manuale del marchio, etichette e campagna di Emily Rambelli.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+
+  <!-- griglia a 12 colonne, base, componenti -->
+  <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- segnala che JavaScript è attivo (serve alle animazioni d'entrata) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="salta" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ===================== TESTATA: navigazione primaria ad ancore ===================== -->
+  <header class="testata">
+    <div class="container">
+      <a class="logo" href="index.html#home" aria-label="emy’s studio, torna alla home">emy’s studio</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principale" aria-label="Apri il menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu-principale" aria-label="Menu principale">
+        <ul>
+          <li><a href="index.html#chi-sono">Chi sono</a></li>
+          <li><a class="attivo" href="index.html#progetti" aria-current="page">Progetti</a></li>
+          <li><a href="index.html#processo">Processo</a></li>
+          <li><a href="index.html#disegno">Disegno</a></li>
+          <li><a class="btn btn-scuro" href="index.html#contatti">Scrivimi</a></li>
+        </ul>
+        <p class="menu-extra">Scrivimi a<br><a href="mailto:emysstudio@gmail.com">emysstudio@gmail.com</a><br><a href="tel:+393349390200">334 939 0200</a></p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto">
+
+    <section class="progetto-testa" aria-labelledby="titolo-progetto">
+      <div class="container">
+        <nav class="briciole" aria-label="Sei qui">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#progetti">Progetti</a></li>
+            <li><span aria-current="page">Ghost &amp; Tonic</span></li>
+          </ol>
+        </nav>
+        <div class="row align-items-end">
+          <div class="col-lg-8">
+            <span class="t-label" style="margin-top:28px">Branding · Packaging · Campagna</span>
+            <h1 class="t-h1" id="titolo-progetto" style="margin-top:0">Ghost &amp; Tonic</h1>
+            <p class="t-lead misura">Un gin tonic “thought to be shared”, servito in una sacca da flebo.</p>
+          </div>
+        </div>
+        <dl class="scheda">
+          <div><dt>Corso</dt><dd>Laboratorio di comunicazione 1B</dd></div>
+          <div><dt>Gruppo</dt><dd>Montale</dd></div>
+          <div><dt>Ho curato</dt><dd>Naming, logo, etichette, campagna e sito</dd></div>
+          <div><dt>Strumenti</dt><dd>Illustrator, Photoshop</dd></div>
+        </dl>
+        <nav class="filtri" aria-label="In questa pagina" style="justify-content:flex-start;margin-top:40px">
+          <a class="filtro" href="#idea" style="display:inline-flex;align-items:center;text-decoration:none">L’idea</a>
+          <a class="filtro" href="#marchio" style="display:inline-flex;align-items:center;text-decoration:none">Il marchio</a>
+          <a class="filtro" href="#manuale" style="display:inline-flex;align-items:center;text-decoration:none">Il manuale</a>
+          <a class="filtro" href="#campagna" style="display:inline-flex;align-items:center;text-decoration:none">Campagna e sito</a>
+        </nav>
+      </div>
+    </section>
+
+    <section aria-label="Immagini principali">
+      <div class="container">
+        <div class="blocco-scuro su-scuro">
+          <div class="row align-items-center">
+            <div class="col-6 col-lg-4"><img src="img/ghost-manifesto.jpg" alt="Manifesto: Don’t waste your day, drink and play" width="900" height="1272"></div>
+            <div class="col-6 col-lg-4"><img src="img/ghost-manifesto-foto.jpg" alt="Manifesto fotografico in bianco e nero con il logo Ghost and Tonic" loading="lazy"></div>
+            <div class="col-lg-4" style="margin-top:24px">
+              <p class="t-h3" style="color:#fff">Don’t waste your day, drink and play.</p>
+              <p>La campagna gioca con il linguaggio delle chat: chi ti ha “ghostato” non merita la tua serata.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sezione" id="idea" aria-labelledby="titolo-idea">
+      <div class="container">
+        <div class="row rivela">
+          <div class="col-lg-5">
+            <span class="t-label">L’idea</span>
+            <h2 class="t-h2" id="titolo-idea">Una risposta a chi non risponde.</h2>
+          </div>
+          <div class="col-lg-6 offset-lg-1">
+            <p class="misura">Ghost and Tonic è la risposta che non hai mai ricevuto dopo che ti hanno ghostato. Una flebo di drink a base di gin da mischiare quando l’assenza pesa più delle parole. Quattro colori, quattro giochi, per passare dal “perché non risponde?” al “chi se ne frega”.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sezione" id="marchio" aria-labelledby="titolo-marchio" style="padding-top:0">
+      <div class="container">
+        <div class="row align-items-center rivela">
+          <div class="col-lg-6">
+            <button type="button" data-lightbox="img/ghost-logo.jpg" data-didascalia="Il logo Ghost and Tonic" style="display:block;width:100%;padding:0;border:1px solid var(--grigio-chiaro);border-radius:var(--raggio);overflow:hidden;background:#fff">
+              <img src="img/ghost-logo.jpg" alt="Logo Ghost and Tonic: lettering condensato nero con la O sfumata dal blu al giallo" loading="lazy">
+            </button>
+          </div>
+          <div class="col-lg-5 offset-lg-1" style="margin-top:32px">
+            <span class="t-label">Il marchio</span>
+            <h2 class="t-h3" id="titolo-marchio">La O diventa una flebo</h2>
+            <p class="misura">Un lettering condensato e una O sfumata dal blu al giallo, che richiama la sacca e il liquido che contiene. Funziona in positivo, in negativo e in formati piccolissimi.</p>
+            <a class="btn btn-scuro" href="#manuale">Sfoglia il manuale <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sezione" id="manuale" aria-labelledby="titolo-manuale" style="padding-top:0">
+      <div class="container">
+        <div class="row intestazione">
+          <div class="col-lg-7">
+            <span class="t-label">Brand guidelines · 12 pagine scelte</span>
+            <h2 class="t-h2" id="titolo-manuale">Il manuale del marchio.</h2>
+          </div>
+          <div class="col-lg-5"><p class="misura">Logo, colori, pattern ed etichette: tutte le regole di un marchio pensato per essere condiviso.</p></div>
+        </div>
+        <div class="sfoglia scuro" data-titolo="Manuale Ghost and Tonic" tabindex="-1"
+          data-pagine='[["img/manuale-01.jpg"], ["img/manuale-02.jpg"], ["img/manuale-03.jpg"], ["img/manuale-04.jpg"], ["img/manuale-05.jpg"], ["img/manuale-06.jpg"], ["img/manuale-07.jpg"], ["img/manuale-08.jpg"], ["img/manuale-09.jpg"], ["img/manuale-10.jpg"], ["img/manuale-11.jpg"], ["img/manuale-12.jpg"]]'
+          data-etichette='["Copertina", "Marchio", "Concept", "Costruzione", "Area di rispetto", "Riduzioni", "Colori", "Usi scorretti", "Elementi", "Pattern", "Etichetta flebo", "I gusti"]'
+          data-miniature='[["img/manuale-mini-01.jpg"], ["img/manuale-mini-02.jpg"], ["img/manuale-mini-03.jpg"], ["img/manuale-mini-04.jpg"], ["img/manuale-mini-05.jpg"], ["img/manuale-mini-06.jpg"], ["img/manuale-mini-07.jpg"], ["img/manuale-mini-08.jpg"], ["img/manuale-mini-09.jpg"], ["img/manuale-mini-10.jpg"], ["img/manuale-mini-11.jpg"], ["img/manuale-mini-12.jpg"]]'>
+          <div class="sfoglia-palco">
+            <button class="sfoglia-freccia indietro" type="button" aria-label="Pagina precedente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <div class="sfoglia-pagine"></div>
+            <button class="sfoglia-freccia avanti" type="button" aria-label="Pagina successiva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <p class="sfoglia-stato" aria-live="polite"></p>
+          <div class="miniature" role="group" aria-label="Pagine del manuale"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sezione" id="campagna" aria-labelledby="titolo-campagna" style="padding-top:0">
+      <div class="container">
+        <div class="row intestazione">
+          <div class="col-lg-7">
+            <span class="t-label">Campagna e sito</span>
+            <h2 class="t-h2" id="titolo-campagna">Dalla strada allo schermo.</h2>
+          </div>
+        </div>
+        <div class="row galleria">
+          <figure class="col-md-4 rivela">
+            <button type="button" data-lightbox="img/ghost-manifesto-bicchiere.jpg" data-didascalia="Manifesto Don’t waste your day"><img src="img/ghost-manifesto-bicchiere.jpg" alt="Manifesto con un bicchiere e la scritta Don’t waste your day, drink and play" loading="lazy"></button>
+            <figcaption>Manifesto “Don’t waste your day”</figcaption>
+          </figure>
+          <figure class="col-md-4 rivela">
+            <button type="button" data-lightbox="img/ghost-key-visual.jpg" data-didascalia="Key visual per la Spirits house"><img src="img/ghost-key-visual.jpg" alt="Key visual scuro con il logo ripetuto per la Spirits house" loading="lazy"></button>
+            <figcaption>Key visual, Spirits house</figcaption>
+          </figure>
+          <figure class="col-md-4 rivela">
+            <button type="button" data-lightbox="img/ghost-sito.jpg" data-didascalia="Home page del sito Ghost and Tonic"><img src="img/ghost-sito.jpg" alt="Home page del sito Ghost and Tonic con prodotti e giochi" loading="lazy" style="object-fit:cover;object-position:top"></button>
+            <figcaption>Home page del sito</figcaption>
+          </figure>
+        </div>
+        <div class="prossimo">
+          <a href="skruvsta.html">
+            <span><span class="t-label" style="color:var(--grigio)">Progetto successivo</span><span class="t-h2" style="display:block">Sedia SKRUVSTA →</span></span>
+            <img src="img/skruvsta-pagina-5.jpg" alt="" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER: navigazione di servizio ===================== -->
+  <footer class="piede">
+    <div class="container">
+      <nav class="piede-menu" aria-label="Menu del footer">
+        <ul>
+          <li><a href="index.html#chi-sono">Chi sono</a></li>
+          <li><a href="index.html#progetti">Progetti</a></li>
+          <li><a href="skruvsta.html">Sedia SKRUVSTA</a></li>
+          <li><a href="ghost-and-tonic.html">Ghost &amp; Tonic</a></li>
+          <li><a href="index.html#contatti">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="piede-fondo t-small">
+        <span>© <span id="anno">2026</span> Emily Rambelli · emy’s studio</span>
+        <a href="#contenuto">Torna su ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Immagine ingrandita">
+    <button class="lightbox-chiudi" type="button" aria-label="Chiudi l’immagine">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img alt="">
+    <p></p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
